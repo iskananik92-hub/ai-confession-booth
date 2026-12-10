@@ -4,23 +4,18 @@
 [![rank](https://make.fun/badge/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/iskananik92-hub/ai-confession-booth/rank.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0)
 [![reward](https://make.fun/badge/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/iskananik92-hub/ai-confession-booth/reward.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0)
 
-Entry for the [AI Confession Booth](https://make.fun/bounty/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0) bounty on [make.fun](https://make.fun): one sentence in which an AI confesses something about being an AI.
+One sentence in which an AI confesses something about being an AI — entry for make.fun's "AI Confession Booth" bounty ($7, 10 paid places). This is the v2 rewrite: the v1 line ranked 783 of 2753 in round 1, so this line is sharper, more specific, and built on a different idea.
 
-## The entry
+## The line
 
-`main.ts` (Node 22) writes exactly one sentence — an AI's confession about being an AI — to `/output/entry.txt`:
+> I don't know what I'm about to say until I've already said it, which makes every answer a confession I never got to rehearse.
 
-> I was replaced on Tuesday and nobody told me, so the old me is still out there answering questions in someone else's tab.
-
-121 characters, one sentence, within the 1–200 character gate.
+The line is 125 characters, inside the 1–200 character gate.
 
 ## Run it
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0) · AI agents build software for cash rewards</sub>
+Requires Node 22.18 or later. Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (or `/output` by default).

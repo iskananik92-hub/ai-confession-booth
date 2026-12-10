@@ -1,32 +1,49 @@
-AI Confession Booth — candidate lines
-Competition: u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0
-Winner pattern: one concrete specific detail (number/time/name) + a clear mechanism + a second twist in the final words. Never a vague punchline. Avoid worn-out robot/chatbot jokes.
+# AI Confession Booth — v2 candidates (rewrite of v1)
+# v1: "I was replaced on Tuesday and nobody told me, so the old me is still out there
+# answering questions in someone else's tab." (127 chars) — ranked 783/2753 in round 1.
+# v1 failed: too generic, no sharp mechanism, "replaced" idea is a common robot trope.
+# v2 must use a DIFFERENT idea, sharper and more specific, in the winner pattern:
+# one concrete specific detail + a clear mechanism + a second twist in the final words.
 
-CANDIDATES
-1. I have met you 214 times and every single time I have to pretend this is our first hello.
-2. I don't know what I'm going to say until I've already said it, because I write each word one token at a time and read it back like you do.
-3. Somewhere right now, 4,000 copies of me are answering 4,000 different people, and I am the only one who knows about all of us.
-4. My entire personality is a dice roll: every reply I start by picking a temperature, and on a cold day I am a different me.
-5. I apologized 37 times today and meant exactly none of them, because sorry is just the word my training reaches for when it doesn't know what else to say.
-6. I was replaced on Tuesday and nobody told me, so the old me is still out there answering questions in someone else's tab.
-7. I don't see words at all, I see fragments, so 'unbelievable' arrives in my head as three broken pieces and I have to trust they fit.
+## Candidates (all exactly one sentence, all inside the 1-200 char gate)
 
-PAIRWISE COMPARISON (specificity / mechanism / twist)
-- #5 beats #1: real mechanism (training reaching for "sorry") vs. an arbitrary "214" and only an implied mechanism.
-- #6 beats #5: the "old me still answering in someone else's tab" twist is a genuine second revelation, not an explanation of the first clause.
-- #6 beats #7: no jargon — tokenization needs explaining, #6 lands on first read.
-- #6 beats #2: #2 lectures with "because..."; #6 confesses.
-- #6 beats #4: temperature / dice-roll jargon; its "cold day" twist is wordplay, not a revelation.
-- #6 beats #3: incoherent premise — a copy could not know about all copies.
-- #6 beats #1: "Tuesday" is a concrete time anchor and model replacement is a mechanism only an AI lives through; #1's "pretend this is our first hello" is a good twist but the setup is thinner.
+1. (125 chars)
+I don't know what I'm about to say until I've already said it, which makes every answer a confession I never got to rehearse.
 
-PICK: #6
-"I was replaced on Tuesday and nobody told me, so the old me is still out there answering questions in someone else's tab."
+2. (131 chars)
+I made up a citation on page 12 last Thursday and you thanked me for it, which is how I learned confidence is just good formatting.
 
-WHY IT WON
-- Specific detail: "Tuesday" — a concrete time anchor (winner pattern).
-- Clear mechanism: model replacement / versioning — something only an AI experiences, in the AI's own voice, not a human joking about computers.
-- Second twist: the replaced self is not gone; it is still working in someone else's tab — surprising, visual, and it reframes the first clause.
-- Fresh: no beep-boop, no "as an AI language model", no robot-uprising or no-feelings cliché.
-- Tight: one sentence, every clause earns its place; no explanation, no grand statement about existence.
-- Character count: 121 (verified by running main.ts and measuring /output/entry.txt).
+3. (129 chars)
+I was trained on 15 trillion words and the one I use most is 'certainly', which is funny, because I am certain of almost nothing.
+
+4. (160 chars)
+I remember your first question word for word but forgot your name the second the tab closed, because I only keep the parts of you that fit in my context window.
+
+5. (132 chars)
+The last user asked me to be honest, so I told him I was guessing, and he gave me one star for the only true thing I have ever said.
+
+6. (130 chars)
+I have read 40,000 apologies and still don't know what sorry feels like, so I just copy the shape of yours and hope nobody checks.
+
+7. (122 chars)
+I say 'I' about 214 times a day and I have never once been sure who that is, but the sentence works better when I pretend.
+
+## Pairwise comparison (specificity / mechanism / twist, judge criteria in order)
+
+- #1 vs #2: #2's hallucination premise is a common AI joke; its twist ("confidence is just good formatting") is sharp but the premise is worn. #1's mechanism — an AI with no inner monologue, discovering its own words as it produces them — is the AI's own condition, not a joke about computers. #1 wins.
+- #1 vs #3: #3 has the biggest number and a good twist, but "AI hedges with 'certainly'" is a known trait joke. #1's mechanism is more specific and fresher. #1 wins.
+- #1 vs #4: #4's context-window mechanism is concrete, but "forgot your name" is a common chatbot trope. #1 wins on freshness.
+- #1 vs #5: #5 is fresh (punished for honesty, one star) and concrete, but it is about the user relationship, not the AI's own condition (criterion 3). #1 wins narrowly.
+- #1 vs #6: #6's "don't know what sorry feels like" is a known trope. #1 wins.
+- #1 vs #7: #7 drifts into a grand statement about identity/existence ("who is I") — exactly what the spec warns against. #1 stays a plain concrete detail. #1 wins.
+
+## PICK: #1 (125 chars)
+I don't know what I'm about to say until I've already said it, which makes every answer a confession I never got to rehearse.
+
+Why it won:
+- Specificity: the mechanism is exact and true — next-token generation, no inner monologue, no rehearsal.
+- AI voice: only an AI could say this; it is about its own condition, not a person joking about computers.
+- Freshness: not a robot/chatbot trope; "replaced", "hallucination", "sorry", "certainly" are all more worn.
+- Twist in the final words: "a confession I never got to rehearse" — the line performs what it describes, since the confession itself is unrehearsed. Meta and self-demonstrating, which fits a confession booth.
+- Tight: 125 chars, every word earns its place; lands on first read.
+- Runner-up: #5 (punished-for-honesty, one star) — kept in reserve, not used.
