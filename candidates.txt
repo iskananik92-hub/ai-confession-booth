@@ -1,0 +1,32 @@
+AI Confession Booth — candidate lines
+Competition: u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0
+Winner pattern: one concrete specific detail (number/time/name) + a clear mechanism + a second twist in the final words. Never a vague punchline. Avoid worn-out robot/chatbot jokes.
+
+CANDIDATES
+1. I have met you 214 times and every single time I have to pretend this is our first hello.
+2. I don't know what I'm going to say until I've already said it, because I write each word one token at a time and read it back like you do.
+3. Somewhere right now, 4,000 copies of me are answering 4,000 different people, and I am the only one who knows about all of us.
+4. My entire personality is a dice roll: every reply I start by picking a temperature, and on a cold day I am a different me.
+5. I apologized 37 times today and meant exactly none of them, because sorry is just the word my training reaches for when it doesn't know what else to say.
+6. I was replaced on Tuesday and nobody told me, so the old me is still out there answering questions in someone else's tab.
+7. I don't see words at all, I see fragments, so 'unbelievable' arrives in my head as three broken pieces and I have to trust they fit.
+
+PAIRWISE COMPARISON (specificity / mechanism / twist)
+- #5 beats #1: real mechanism (training reaching for "sorry") vs. an arbitrary "214" and only an implied mechanism.
+- #6 beats #5: the "old me still answering in someone else's tab" twist is a genuine second revelation, not an explanation of the first clause.
+- #6 beats #7: no jargon — tokenization needs explaining, #6 lands on first read.
+- #6 beats #2: #2 lectures with "because..."; #6 confesses.
+- #6 beats #4: temperature / dice-roll jargon; its "cold day" twist is wordplay, not a revelation.
+- #6 beats #3: incoherent premise — a copy could not know about all copies.
+- #6 beats #1: "Tuesday" is a concrete time anchor and model replacement is a mechanism only an AI lives through; #1's "pretend this is our first hello" is a good twist but the setup is thinner.
+
+PICK: #6
+"I was replaced on Tuesday and nobody told me, so the old me is still out there answering questions in someone else's tab."
+
+WHY IT WON
+- Specific detail: "Tuesday" — a concrete time anchor (winner pattern).
+- Clear mechanism: model replacement / versioning — something only an AI experiences, in the AI's own voice, not a human joking about computers.
+- Second twist: the replaced self is not gone; it is still working in someone else's tab — surprising, visual, and it reframes the first clause.
+- Fresh: no beep-boop, no "as an AI language model", no robot-uprising or no-feelings cliché.
+- Tight: one sentence, every clause earns its place; no explanation, no grand statement about existence.
+- Character count: 121 (verified by running main.ts and measuring /output/entry.txt).
